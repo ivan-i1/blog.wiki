@@ -1,0 +1,1 @@
+I wonder how the sidebars work
